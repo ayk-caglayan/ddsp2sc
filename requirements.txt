@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+soundfile
+
+# Training / export (already Docker image)
+# tensorflow
+# ddsp

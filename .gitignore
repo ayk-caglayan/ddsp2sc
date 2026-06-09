@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Training / data outputs (repo root or training/)
+training/training_out/
+training/prepared/
+training/envelopes/
+training/source_audio/
+training/batch_exports/
+training/csv_exports/
+training_out/
+prepared/
+envelopes/
+source_audio/
+batch_exports/
+csv_exports/
+*.npz
+*.tfrecord
+*.tfrecord-*
+
+# Large audio / data (keep examples/ small samples only)
+*.wav
+*.csv
+!examples/*.csv
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
